@@ -2,52 +2,241 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAJGIRI WEAR</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>RAJGIRI | Built On Trust</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
+
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
-background:#0B0B0B;
-color:white;
+background:#080808;
+color:#fff;
+font-family:Poppins,sans-serif;
+}
+
+nav{
+position:fixed;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(12px);
+z-index:100;
+}
+
+.logo{
+font-size:32px;
+font-family:Cinzel;
+color:#d4af37;
+font-weight:bold;
+letter-spacing:3px;
+}
+
+nav ul{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+font-size:15px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+.hero{
+height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
-height:100vh;
 text-align:center;
+padding:20px;
+background:linear-gradient(180deg,#050505,#111);
 }
 
-h1{
+.hero h1{
 font-size:70px;
-letter-spacing:10px;
-color:#C9A227;
+font-family:Cinzel;
+letter-spacing:8px;
+color:#d4af37;
 }
 
-p{
+.hero h2{
 margin-top:20px;
 font-size:22px;
-color:#ddd;
+font-weight:300;
 }
+
+.hero p{
+margin-top:15px;
+color:#cfcfcf;
+max-width:650px;
+margin-inline:auto;
+line-height:1.8;
+}
+
+.btn{
+margin-top:35px;
+display:inline-block;
+padding:15px 40px;
+background:#d4af37;
+color:#000;
+font-weight:600;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.about{
+
+padding:120px 8%;
+text-align:center;
+
+}
+
+.about h2{
+
+font-size:42px;
+font-family:Cinzel;
+color:#d4af37;
+
+}
+
+.about p{
+
+margin-top:25px;
+max-width:850px;
+margin-inline:auto;
+line-height:2;
+color:#d8d8d8;
+
+}
+
+footer{
+
+padding:40px;
+text-align:center;
+background:#050505;
+margin-top:80px;
+
+}
+
+footer h3{
+
+font-family:Cinzel;
+color:#d4af37;
+
+}
+
+footer p{
+
+margin-top:10px;
+color:#aaa;
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+}
+
 </style>
 
 </head>
 
 <body>
 
+<nav>
+
+<div class="logo">RAJGIRI</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">Collection</a></li>
+
+<li><a href="#">About</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
 <div>
 
 <h1>RAJGIRI</h1>
 
-<p>Built on Trust.</p>
+<h2>BUILT ON TRUST.</h2>
+
+<p>
+
+Luxury Indian Streetwear crafted for those who build their own identity.
+
+</p>
+
+<a class="btn" href="#">SHOP NOW</a>
 
 </div>
 
-</body>
+</section>
 
+<section class="about">
+
+<h2>OUR STORY</h2>
+
+<p>
+
+RAJGIRI is more than clothing.
+It represents discipline, confidence and trust.
+Every product is designed to give you a premium experience.
+
+</p>
+
+</section>
+
+<footer>
+
+<h3>RAJGIRI</h3>
+
+<p>Built On Trust.</p>
+
+<p>© 2026 RAJGIRI. All Rights Reserved.</p>
+
+</footer>
+
+</body>
 </html>
